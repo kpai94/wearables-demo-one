@@ -1,0 +1,16 @@
+{
+  "page_content": "Matcha Latte (cup). Creamy matcha green tea drink prepared with milk. Bright green color with a smooth, slightly sweet taste. Commonly served hot or iced. Notes: matcha beverage in a takeaway cup; may have foam on top.",
+  "metadata": {
+    "name": "Matcha Latte (Cup)",
+    "sku": "BEV-MATCHA-001",
+    "price": 6.25,
+    "brand": "PureGreens Café",
+    "category": "Beverages",
+    "form": "Prepared drink",
+    "size": "12 fl oz",
+    "inStock": true,
+    "offers": [
+      "5% off this week"
+    ]
+  }
+}

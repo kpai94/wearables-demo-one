@@ -1,0 +1,14 @@
+{
+  "page_content": "Vicks VapoRub topical cough suppressant and analgesic ointment. Helps relieve cough due to minor throat and bronchial irritation associated with the common cold, and temporarily relieves minor aches and pains of muscles and joints. Common use: apply to chest and throat for cough relief; can be used on sore muscles. Key notes: strong menthol/eucalyptus aroma; external use only.",
+  "metadata": {
+    "name": "Vicks VapoRub",
+    "sku": "HLTH-VICKS-VR-001",
+    "price": 7.99,
+    "brand": "Vicks",
+    "category": "Health & Wellness",
+    "form": "Ointment",
+    "size": "50 g",
+    "active_ingredients": "Camphor, Menthol, Eucalyptus Oil",
+    "inStock": true
+  }
+}

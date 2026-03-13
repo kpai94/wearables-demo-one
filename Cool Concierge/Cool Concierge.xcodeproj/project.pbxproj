@@ -1,0 +1,722 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B65053782F2C751B00E80130 /* MWDATCamera in Frameworks */ = {isa = PBXBuildFile; productRef = B65053772F2C751B00E80130 /* MWDATCamera */; };
+		B650537A2F2C751B00E80130 /* MWDATCore in Frameworks */ = {isa = PBXBuildFile; productRef = B65053792F2C751B00E80130 /* MWDATCore */; };
+		B650537C2F2C752400E80130 /* MWDATMockDevice in Frameworks */ = {isa = PBXBuildFile; productRef = B650537B2F2C752400E80130 /* MWDATMockDevice */; };
+		B68FFC782F30056900E34A50 /* QuickPocView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B68FFC752F30056900E34A50 /* QuickPocView.swift */; };
+		B68FFC792F30056900E34A50 /* OfferAudioNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = B68FFC702F30056900E34A50 /* OfferAudioNotifier.swift */; };
+		B68FFC7A2F30056900E34A50 /* RAGAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B68FFC6D2F30056900E34A50 /* RAGAPIClient.swift */; };
+		B68FFC7B2F30056900E34A50 /* MockRAGService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B68FFC6C2F30056900E34A50 /* MockRAGService.swift */; };
+		B68FFC7C2F30056900E34A50 /* ApparelViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B68FFC722F30056900E34A50 /* ApparelViewModel.swift */; };
+		B68FFC7D2F30056900E34A50 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = B68FFC6F2F30056900E34A50 /* Logger.swift */; };
+		B68FFC7E2F30056900E34A50 /* ChatModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B68FFC692F30056900E34A50 /* ChatModels.swift */; };
+		B68FFC7F2F30056900E34A50 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = B68FFC742F30056900E34A50 /* ImagePicker.swift */; };
+		B68FFC802F30056900E34A50 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B68FFC6A2F30056900E34A50 /* Models.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B65053292F2C6D0300E80130 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B65053132F2C6D0100E80130 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B650531A2F2C6D0100E80130;
+			remoteInfo = "Cool Concierge";
+		};
+		B65053332F2C6D0400E80130 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B65053132F2C6D0100E80130 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B650531A2F2C6D0100E80130;
+			remoteInfo = "Cool Concierge";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B650531B2F2C6D0100E80130 /* Cool Concierge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Cool Concierge.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B65053282F2C6D0300E80130 /* Cool ConciergeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Cool ConciergeTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B65053322F2C6D0400E80130 /* Cool ConciergeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Cool ConciergeUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B68FFC692F30056900E34A50 /* ChatModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatModels.swift; sourceTree = "<group>"; };
+		B68FFC6A2F30056900E34A50 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B68FFC6C2F30056900E34A50 /* MockRAGService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockRAGService.swift; sourceTree = "<group>"; };
+		B68FFC6D2F30056900E34A50 /* RAGAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RAGAPIClient.swift; sourceTree = "<group>"; };
+		B68FFC6F2F30056900E34A50 /* Logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logger.swift; sourceTree = "<group>"; };
+		B68FFC702F30056900E34A50 /* OfferAudioNotifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfferAudioNotifier.swift; sourceTree = "<group>"; };
+		B68FFC722F30056900E34A50 /* ApparelViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApparelViewModel.swift; sourceTree = "<group>"; };
+		B68FFC742F30056900E34A50 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		B68FFC752F30056900E34A50 /* QuickPocView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickPocView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B650531D2F2C6D0100E80130 /* Cool Concierge */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Cool Concierge";
+			sourceTree = "<group>";
+		};
+		B650532B2F2C6D0300E80130 /* Cool ConciergeTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Cool ConciergeTests";
+			sourceTree = "<group>";
+		};
+		B65053352F2C6D0400E80130 /* Cool ConciergeUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Cool ConciergeUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B65053182F2C6D0100E80130 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B65053782F2C751B00E80130 /* MWDATCamera in Frameworks */,
+				B650537C2F2C752400E80130 /* MWDATMockDevice in Frameworks */,
+				B650537A2F2C751B00E80130 /* MWDATCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B65053252F2C6D0300E80130 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B650532F2F2C6D0400E80130 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B65053122F2C6D0100E80130 = {
+			isa = PBXGroup;
+			children = (
+				B68FFC772F30056900E34A50 /* quickPoc */,
+				B650531D2F2C6D0100E80130 /* Cool Concierge */,
+				B650532B2F2C6D0300E80130 /* Cool ConciergeTests */,
+				B65053352F2C6D0400E80130 /* Cool ConciergeUITests */,
+				B65053762F2C751B00E80130 /* Frameworks */,
+				B650531C2F2C6D0100E80130 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B650531C2F2C6D0100E80130 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B650531B2F2C6D0100E80130 /* Cool Concierge.app */,
+				B65053282F2C6D0300E80130 /* Cool ConciergeTests.xctest */,
+				B65053322F2C6D0400E80130 /* Cool ConciergeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B65053762F2C751B00E80130 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B68FFC6B2F30056900E34A50 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B68FFC692F30056900E34A50 /* ChatModels.swift */,
+				B68FFC6A2F30056900E34A50 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B68FFC6E2F30056900E34A50 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B68FFC6C2F30056900E34A50 /* MockRAGService.swift */,
+				B68FFC6D2F30056900E34A50 /* RAGAPIClient.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B68FFC712F30056900E34A50 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				B68FFC6F2F30056900E34A50 /* Logger.swift */,
+				B68FFC702F30056900E34A50 /* OfferAudioNotifier.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		B68FFC732F30056900E34A50 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B68FFC722F30056900E34A50 /* ApparelViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		B68FFC762F30056900E34A50 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B68FFC742F30056900E34A50 /* ImagePicker.swift */,
+				B68FFC752F30056900E34A50 /* QuickPocView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B68FFC772F30056900E34A50 /* quickPoc */ = {
+			isa = PBXGroup;
+			children = (
+				B68FFC6B2F30056900E34A50 /* Models */,
+				B68FFC6E2F30056900E34A50 /* Services */,
+				B68FFC712F30056900E34A50 /* Utils */,
+				B68FFC732F30056900E34A50 /* ViewModels */,
+				B68FFC762F30056900E34A50 /* Views */,
+			);
+			name = quickPoc;
+			path = ../quickPoc;
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B650531A2F2C6D0100E80130 /* Cool Concierge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B650533C2F2C6D0400E80130 /* Build configuration list for PBXNativeTarget "Cool Concierge" */;
+			buildPhases = (
+				B65053172F2C6D0100E80130 /* Sources */,
+				B65053182F2C6D0100E80130 /* Frameworks */,
+				B65053192F2C6D0100E80130 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B650531D2F2C6D0100E80130 /* Cool Concierge */,
+			);
+			name = "Cool Concierge";
+			packageProductDependencies = (
+				B65053772F2C751B00E80130 /* MWDATCamera */,
+				B65053792F2C751B00E80130 /* MWDATCore */,
+				B650537B2F2C752400E80130 /* MWDATMockDevice */,
+			);
+			productName = "Cool Concierge";
+			productReference = B650531B2F2C6D0100E80130 /* Cool Concierge.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B65053272F2C6D0300E80130 /* Cool ConciergeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B650533F2F2C6D0400E80130 /* Build configuration list for PBXNativeTarget "Cool ConciergeTests" */;
+			buildPhases = (
+				B65053242F2C6D0300E80130 /* Sources */,
+				B65053252F2C6D0300E80130 /* Frameworks */,
+				B65053262F2C6D0300E80130 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B650532A2F2C6D0300E80130 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B650532B2F2C6D0300E80130 /* Cool ConciergeTests */,
+			);
+			name = "Cool ConciergeTests";
+			packageProductDependencies = (
+			);
+			productName = "Cool ConciergeTests";
+			productReference = B65053282F2C6D0300E80130 /* Cool ConciergeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B65053312F2C6D0400E80130 /* Cool ConciergeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B65053422F2C6D0400E80130 /* Build configuration list for PBXNativeTarget "Cool ConciergeUITests" */;
+			buildPhases = (
+				B650532E2F2C6D0400E80130 /* Sources */,
+				B650532F2F2C6D0400E80130 /* Frameworks */,
+				B65053302F2C6D0400E80130 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B65053342F2C6D0400E80130 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B65053352F2C6D0400E80130 /* Cool ConciergeUITests */,
+			);
+			name = "Cool ConciergeUITests";
+			packageProductDependencies = (
+			);
+			productName = "Cool ConciergeUITests";
+			productReference = B65053322F2C6D0400E80130 /* Cool ConciergeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B65053132F2C6D0100E80130 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					B650531A2F2C6D0100E80130 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					B65053272F2C6D0300E80130 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = B650531A2F2C6D0100E80130;
+					};
+					B65053312F2C6D0400E80130 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = B650531A2F2C6D0100E80130;
+					};
+				};
+			};
+			buildConfigurationList = B65053162F2C6D0100E80130 /* Build configuration list for PBXProject "Cool Concierge" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B65053122F2C6D0100E80130;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B65053452F2C6D8600E80130 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B650531C2F2C6D0100E80130 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B650531A2F2C6D0100E80130 /* Cool Concierge */,
+				B65053272F2C6D0300E80130 /* Cool ConciergeTests */,
+				B65053312F2C6D0400E80130 /* Cool ConciergeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B65053192F2C6D0100E80130 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B65053262F2C6D0300E80130 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B65053302F2C6D0400E80130 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B65053172F2C6D0100E80130 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B68FFC782F30056900E34A50 /* QuickPocView.swift in Sources */,
+				B68FFC792F30056900E34A50 /* OfferAudioNotifier.swift in Sources */,
+				B68FFC7A2F30056900E34A50 /* RAGAPIClient.swift in Sources */,
+				B68FFC7B2F30056900E34A50 /* MockRAGService.swift in Sources */,
+				B68FFC7C2F30056900E34A50 /* ApparelViewModel.swift in Sources */,
+				B68FFC7D2F30056900E34A50 /* Logger.swift in Sources */,
+				B68FFC7E2F30056900E34A50 /* ChatModels.swift in Sources */,
+				B68FFC7F2F30056900E34A50 /* ImagePicker.swift in Sources */,
+				B68FFC802F30056900E34A50 /* Models.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B65053242F2C6D0300E80130 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B650532E2F2C6D0400E80130 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B650532A2F2C6D0300E80130 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B650531A2F2C6D0100E80130 /* Cool Concierge */;
+			targetProxy = B65053292F2C6D0300E80130 /* PBXContainerItemProxy */;
+		};
+		B65053342F2C6D0400E80130 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B650531A2F2C6D0100E80130 /* Cool Concierge */;
+			targetProxy = B65053332F2C6D0400E80130 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B650533A2F2C6D0400E80130 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 7Y582N88VN;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B650533B2F2C6D0400E80130 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 7Y582N88VN;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B650533D2F2C6D0400E80130 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Y582N88VN;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kapai.Cool-Concierge";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B650533E2F2C6D0400E80130 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Y582N88VN;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kapai.Cool-Concierge";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B65053402F2C6D0400E80130 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Y582N88VN;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kapai.Cool-ConciergeTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Cool Concierge.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Cool Concierge";
+			};
+			name = Debug;
+		};
+		B65053412F2C6D0400E80130 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Y582N88VN;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kapai.Cool-ConciergeTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Cool Concierge.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Cool Concierge";
+			};
+			name = Release;
+		};
+		B65053432F2C6D0400E80130 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Y582N88VN;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kapai.Cool-ConciergeUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Cool Concierge";
+			};
+			name = Debug;
+		};
+		B65053442F2C6D0400E80130 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Y582N88VN;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kapai.Cool-ConciergeUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Cool Concierge";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B65053162F2C6D0100E80130 /* Build configuration list for PBXProject "Cool Concierge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B650533A2F2C6D0400E80130 /* Debug */,
+				B650533B2F2C6D0400E80130 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B650533C2F2C6D0400E80130 /* Build configuration list for PBXNativeTarget "Cool Concierge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B650533D2F2C6D0400E80130 /* Debug */,
+				B650533E2F2C6D0400E80130 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B650533F2F2C6D0400E80130 /* Build configuration list for PBXNativeTarget "Cool ConciergeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B65053402F2C6D0400E80130 /* Debug */,
+				B65053412F2C6D0400E80130 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B65053422F2C6D0400E80130 /* Build configuration list for PBXNativeTarget "Cool ConciergeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B65053432F2C6D0400E80130 /* Debug */,
+				B65053442F2C6D0400E80130 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B65053452F2C6D8600E80130 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/facebook/meta-wearables-dat-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B65053772F2C751B00E80130 /* MWDATCamera */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B65053452F2C6D8600E80130 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATCamera;
+		};
+		B65053792F2C751B00E80130 /* MWDATCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B65053452F2C6D8600E80130 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATCore;
+		};
+		B650537B2F2C752400E80130 /* MWDATMockDevice */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B65053452F2C6D8600E80130 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATMockDevice;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B65053132F2C6D0100E80130 /* Project object */;
+}

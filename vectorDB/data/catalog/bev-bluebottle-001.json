@@ -1,0 +1,16 @@
+{
+  "page_content": "Blue Bottle Coffee Cold Brew (bottled). Smooth, ready-to-drink cold brew coffee with a clean, lightly sweet finish. Best served chilled. Notes: bottled coffee beverage; look for Blue Bottle branding on the label.",
+  "metadata": {
+    "name": "Blue Bottle Cold Brew Coffee (Bottle)",
+    "sku": "BEV-BLUEBOTTLE-001",
+    "price": 5.49,
+    "brand": "Blue Bottle Coffee",
+    "category": "Beverages",
+    "form": "Ready-to-drink bottled coffee",
+    "size": "8 fl oz",
+    "inStock": true,
+    "offers": [
+      "10% off when you buy 2 or more"
+    ]
+  }
+}
